@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wasi Tech | Mobile & Web Expert</title>
+    <style>
+        :root {
+            --primary: #00d4ff;
+            --bg: #0a0a0a;
+            --card: #161616;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* --- 3D Animation Header --- */
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            perspective: 1000px; /* Crucial for 3D */
+        }
+
+        .logo-3d {
+            font-size: 4rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-transform: uppercase;
+            transform: rotateX(10deg) rotateY(-10deg);
+            animation: float 4s ease-in-out infinite;
+            text-shadow: 0 10px 20px rgba(0, 212, 255, 0.5);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotateX(10deg) rotateY(-10deg); }
+            50% { transform: translateY(-20px) rotateX(-10deg) rotateY(10deg); }
+        }
+
+        /* --- Responsive Grid --- */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            width: 90%;
+            max-width: 1200px;
+            padding-bottom: 50px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid #333;
+            text-align: center;
+            transition: 0.5s;
+            transform-style: preserve-3d; /* Allows child elements to be 3D */
+        }
+
+        .card:hover {
+            border-color: var(--primary);
+            transform: scale(1.05) rotateY(10deg);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        h2 { color: var(--primary); }
+        
+        .contact-btn {
+            background: var(--primary);
+            color: black;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        footer { padding: 20px; color: #555; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-3d">WASI TECH</div>
+        <p>Expert Mobile Repairing & Web Solutions</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>📱 Mobile Hardware</h2>
+            <p>Master in IC Reballing, LCD Replacement, and Dead Board Recovery.</p>
+        </div>
+
+        <div class="card">
+            <h2>🔓 Software Expert</h2>
+            <p>Android Flashing, FRP Unlocking, and System Optimization.</p>
+        </div>
+
+        <div class="card">
+            <h2>🌐 Web Dev</h2>
+            <p>Building Modern, Responsive, and Animated Websites like this one.</p>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-bottom: 50px;">
+        <h3>Let's Get to Work</h3>
+        <p>📞 +92 307 1114114</p>
+        <p>📧 wasimughal1250@gmail.com</p>
+        <a href="https://wa.me/923071114114" class="contact-btn">Message on WhatsApp</a>
+    </div>
+
+    <footer>© 2026 Wasi Tech Gujranwala. Designed by Waseem.</footer>
+
+</body>
+</html>
